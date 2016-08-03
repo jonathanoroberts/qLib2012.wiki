@@ -5,4 +5,5 @@ This library can be used to easily create questionnaire-like screens in the Psyc
 Use at your own risk...
 
 [Online Documentation](http://psych.colorado.edu/wiki/doku.php?id=department:clipr:realtime:qlib-2-3)
+
 [Download the library from github](https://github.com/jonathanoroberts/qLib2012/archive/master.zip)
