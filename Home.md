@@ -1,6 +1,6 @@
 Welcome to the qLib2012 wiki!
 
-This library can be used to easily create questionnaire-like screens in the PsychoPy coder. It only works on Macs, and with pyGlet style windows.
+This library can be used to easily create questionnaire-like screens in the PsychoPy coder. It only works properly on Macs, and with pyglet style windows.
 
 Use at your own risk...
 
